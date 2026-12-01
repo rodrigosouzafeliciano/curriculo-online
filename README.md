@@ -46,7 +46,7 @@ Full stack developer and QA analyst with 1 year and 4 months at Orbe Soft, worki
 
 - **Languages:** TypeScript, JavaScript (ES6+), Python
 - **Frontend and Mobile:** React.js, Next.js, React Native, Vite, Tailwind CSS, HTML5, CSS3, component-driven architecture, responsive design
-- **Backend and Real-Time:** Node.js, Express.js, Koa.js, WebSockets, Socket.IO, Awilix, JWT, Bcrypt, Clean Architecture, REST APIs
+- **Backend and Real-Time:** Node.js, NestJS, Express.js, Koa.js, WebSockets, Socket.IO, Awilix, JWT, Bcrypt, Clean Architecture, REST APIs
 - **Databases and Caching:** PostgreSQL, Redis, relational modeling, optimized queries
 - **DevOps and Observability:** Docker, Docker Compose, Nginx, Prometheus, Grafana, Linux, Git, GitHub, CI/CD, reverse proxy and SSL/TLS, dev and prod environment parity
 - **Quality Assurance and Testing:** Functional testing, regression testing, user acceptance testing (UAT), bug lifecycle with severity, coverage and traceability matrices
@@ -67,7 +67,7 @@ Full stack developer and QA analyst with 1 year and 4 months at Orbe Soft, worki
 - **Tier 2/3 support (N2/N3):** Diagnosed and resolved production incidents and software failures through log analysis and code debugging, reducing service downtime (MTTR).
 
 #### Independent Developer (Workana and direct consulting)
-**Full Stack Developer (Web, Mobile, and Landing Pages)** · Remote · [workana.com/freelancer/74d3fb12657221480eee7f5aa54fcba5](https://www.workana.com/freelancer/74d3fb12657221480eee7f5aa54fcba5)  
+**Full Stack Developer (Web, Mobile, and Landing Pages)** · Remote · `Feb 2025 - Present` · [workana.com/freelancer/74d3fb12657221480eee7f5aa54fcba5](https://www.workana.com/freelancer/74d3fb12657221480eee7f5aa54fcba5)  
 *Stack: React.js, Next.js, React Native, Node.js, Express.js, PostgreSQL, Redis, Tailwind CSS, REST APIs, Git*
 
 - **Full stack applications:** Built full stack web applications and SaaS platform MVPs on demand, from relational database design to reactive React and Next.js interfaces.
@@ -91,6 +91,7 @@ Repository: [github.com/rodrigosouzafeliciano/projeto-sistema-kanghoo](https://g
 
 #### Personal Portfolio
 [portfolio-rodrigo-pink.vercel.app](https://portfolio-rodrigo-pink.vercel.app) · [github.com/rodrigosouzafeliciano/portfolio-rodrigo](https://github.com/rodrigosouzafeliciano/portfolio-rodrigo)  
+*Stack: React.js, Vite, JavaScript (ES6+), CSS3, HTML5*  
 Responsive, modular site presenting project cases, with attention to Lighthouse performance.
 
 ### Education
@@ -101,7 +102,7 @@ Responsive, modular site presenting project cases, with attention to Lighthouse 
   - Completed: Programming Language course (Python), grade 100/100; data analysis and visualization with Pandas, Matplotlib, and Seaborn; supervised Machine Learning classification (TensorFlow)
 - **SENAC (Serviço Nacional de Aprendizagem Comercial), Brazil**  
   - **Programador Web (Professional Qualification)** · `240 h` · `Jul 2025 - Dec 2025` (Full stack web development with production deployment, ending with the Projeto Integrador)  
-  - **Programador de Sistemas (Professional Qualification)** · `200 h` · `Feb 2025 - Jul 2025` (Systems analysis, databases, testing and maintenance; development of the Kanghoo project)  
+  - **Programador de Sistemas (Professional Qualification)** · `200 h` · `Mar 2025 - Jul 2025` (Systems analysis, databases, testing and maintenance; development of the Kanghoo project)  
   - **Assistente Administrativo (Professional Qualification)** · `160 h` · `Aug 2020 - Dec 2020` (Organization of corporate processes, and drafting and control of organizational documents)
 
 ### Languages
@@ -128,7 +129,7 @@ Desenvolvedor full stack e analista de QA com 1 ano e 4 meses na Orbe Soft, atua
 
 - **Linguagens:** TypeScript, JavaScript (ES6+), Python
 - **Front-end e mobile:** React.js, Next.js, React Native, Vite, Tailwind CSS, HTML5, CSS3, arquitetura orientada a componentes, design responsivo
-- **Back-end e tempo real:** Node.js, Express.js, Koa.js, WebSockets, Socket.IO, Awilix, JWT, Bcrypt, Clean Architecture, REST APIs
+- **Back-end e tempo real:** Node.js, NestJS, Express.js, Koa.js, WebSockets, Socket.IO, Awilix, JWT, Bcrypt, Clean Architecture, REST APIs
 - **Bancos de dados e cache:** PostgreSQL, Redis, modelagem relacional, consultas otimizadas
 - **DevOps e observabilidade:** Docker, Docker Compose, Nginx, Prometheus, Grafana, Linux, Git, GitHub, CI/CD, proxy reverso e SSL/TLS, paridade entre ambientes dev e prod
 - **Qualidade e testes (QA):** Testes funcionais, testes de regressão, testes de aceitação (UAT), ciclo de vida de bugs com severidade, matrizes de cobertura e rastreabilidade
@@ -149,7 +150,7 @@ Desenvolvedor full stack e analista de QA com 1 ano e 4 meses na Orbe Soft, atua
 - **Suporte N2/N3:** Diagnosticou e resolveu incidentes e falhas de software em produção por meio de análise de logs e depuração de código, reduzindo o tempo de indisponibilidade dos serviços (MTTR).
 
 #### Desenvolvedor Independente (Workana e consultoria direta)
-**Desenvolvedor Full Stack (Web, Mobile e Landing Pages)** · Remoto · [workana.com/freelancer/74d3fb12657221480eee7f5aa54fcba5](https://www.workana.com/freelancer/74d3fb12657221480eee7f5aa54fcba5)  
+**Desenvolvedor Full Stack (Web, Mobile e Landing Pages)** · Remoto · `fev. 2025 - presente` · [workana.com/freelancer/74d3fb12657221480eee7f5aa54fcba5](https://www.workana.com/freelancer/74d3fb12657221480eee7f5aa54fcba5)  
 *Tecnologias: React.js, Next.js, React Native, Node.js, Express.js, PostgreSQL, Redis, Tailwind CSS, REST APIs, Git*
 
 - **Aplicações full stack:** Desenvolveu aplicações web full stack e MVPs de plataformas SaaS sob demanda, da modelagem do banco de dados relacional às interfaces reativas em React e Next.js.
@@ -173,6 +174,7 @@ Repositório: [github.com/rodrigosouzafeliciano/projeto-sistema-kanghoo](https:/
 
 #### Portfólio Pessoal
 [portfolio-rodrigo-pink.vercel.app](https://portfolio-rodrigo-pink.vercel.app) · [github.com/rodrigosouzafeliciano/portfolio-rodrigo](https://github.com/rodrigosouzafeliciano/portfolio-rodrigo)  
+*Tecnologias: React.js, Vite, JavaScript (ES6+), CSS3, HTML5*  
 Site responsivo e modular com apresentação de cases, com atenção ao desempenho no Lighthouse.
 
 ### Formação
@@ -183,7 +185,7 @@ Site responsivo e modular com apresentação de cases, com atenção ao desempen
   - Concluído: disciplina de Linguagem de Programação (Python) com nota 100/100; análise e visualização de dados com Pandas, Matplotlib e Seaborn; classificação com Machine Learning supervisionado (TensorFlow)
 - **SENAC (Serviço Nacional de Aprendizagem Comercial)**  
   - **Programador Web (Qualificação Profissional)** · `240 h` · `jul. 2025 - dez. 2025` (Desenvolvimento web full stack, com deploy em produção e Projeto Integrador)  
-  - **Programador de Sistemas (Qualificação Profissional)** · `200 h` · `fev. 2025 - jul. 2025` (Análise de sistemas, banco de dados, testes e manutenção; desenvolvimento do projeto Kanghoo)  
+  - **Programador de Sistemas (Qualificação Profissional)** · `200 h` · `mar. 2025 - jul. 2025` (Análise de sistemas, banco de dados, testes e manutenção; desenvolvimento do projeto Kanghoo)  
   - **Assistente Administrativo (Qualificação Profissional)** · `160 h` · `ago. 2020 - dez. 2020` (Organização de processos corporativos, elaboração e controle de documentos da organização)
 
 ### Idiomas
